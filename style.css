@@ -277,3 +277,8 @@ tbody tr:last-child td { border-bottom:none; }
         grid-template-columns: 1fr;
     }
 }
+.team-gallery .gallery-grid img:nth-child(3) {
+    object-fit: contain !important;
+    object-position: center !important;
+    background-color: #f4f2f7 !important;
+}
