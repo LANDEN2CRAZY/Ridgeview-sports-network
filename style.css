@@ -102,6 +102,109 @@ tbody tr:last-child td { border-bottom:none; }
     margin-bottom: 20px;
 }
 
+/* Ridgeview Unified Sport Network
+   Purple: #4c2e82 | Gold: #b6a47a
+*/
+:root {
+    --purple: #4c2e82;
+    --dark-purple: #211438;
+    --deep-purple: #160e24;
+    --gold: #b6a47a;
+    --white: #fff;
+    --light: #f4f2f7;
+    --text: #302b38;
+    --muted: #716b79;
+    --border: #ded9e6;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 95px; }
+body { font-family: Arial, Helvetica, sans-serif; background: var(--light); color: var(--text); line-height: 1.6; }
+a { text-decoration: none; }
+.site-header { background: var(--deep-purple); color: var(--white); display:flex; align-items:center; justify-content:space-between; gap:24px; padding:14px 5%; border-bottom:4px solid var(--gold); }
+.brand { display:flex; align-items:center; gap:12px; color:var(--white); flex-shrink:0; }
+.school-logo { width:68px; height:68px; object-fit:contain; }
+.brand h1 { font-size:23px; line-height:1.15; letter-spacing:1.5px; }
+.brand p { color:var(--gold); font-size:10px; font-weight:bold; letter-spacing:1.5px; }
+.main-nav { display:flex; flex-wrap:wrap; gap:5px; justify-content:flex-end; }
+.main-nav a { color:white; font-size:13px; font-weight:bold; padding:9px 11px; border-radius:4px; }
+.main-nav a:hover, .main-nav a.active { background:var(--purple); color:var(--gold); }
+.hero { min-height:430px; display:flex; align-items:center; padding:60px 8%; color:white; background: linear-gradient(90deg, rgba(22,14,36,.96), rgba(33,20,56,.72), rgba(33,20,56,.3)), url("sports banner.png") center / cover; }
+.hero-content { max-width:650px; }
+.eyebrow { color:var(--gold); font-size:12px; font-weight:bold; letter-spacing:2.5px; margin-bottom:10px; }
+.hero h2 { font-size:clamp(42px,7vw,76px); line-height:1.02; margin-bottom:18px; }
+.hero-content > p:not(.eyebrow) { max-width:500px; margin-bottom:25px; }
+.main-button { display:inline-block; background:var(--gold); color:var(--deep-purple); padding:12px 22px; font-size:12px; font-weight:900; letter-spacing:1px; border:2px solid var(--gold); }
+.main-button:hover { background:transparent; color:white; }
+.section { padding:65px 6%; }
+.section-heading { text-align:center; margin:0 auto 30px; }
+.section-heading h2, .schedule-heading h2, .team-gallery h2, .about-section h2 { color:var(--dark-purple); font-size:clamp(27px,4vw,40px); line-height:1.2; }
+.section-heading > p:not(.eyebrow) { color:var(--muted); margin-top:8px; }
+.sports-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px; max-width:1300px; margin:auto; }
+.sport-card { min-height:220px; padding:23px; display:flex; flex-direction:column; justify-content:flex-end; color:white; background:linear-gradient(145deg,var(--purple),var(--dark-purple)); border-bottom:5px solid var(--gold); transition:transform .2s; }
+.sport-card:hover { transform:translateY(-5px); }
+.sport-number { color:var(--gold); font-size:13px; font-weight:bold; margin-bottom:auto; }
+.sport-card h3 { font-size:27px; margin-top:22px; }
+.sport-card p { color:#e3ddea; font-size:13px; margin-bottom:16px; }
+.card-link { color:var(--gold); font-size:11px; font-weight:bold; letter-spacing:1px; }
+.upcoming-section { padding:65px 6%; background:white; }
+.upcoming-grid { max-width:1200px; margin:auto; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+.upcoming-card { display:flex; align-items:flex-start; gap:13px; padding:20px; background:var(--light); border-left:4px solid var(--gold); }
+.game-date { background:var(--purple); color:white; padding:9px; min-width:62px; text-align:center; font-size:12px; font-weight:bold; }
+.upcoming-card h3 { color:var(--dark-purple); font-size:17px; }
+.upcoming-card p { font-size:13px; margin-top:4px; }
+.upcoming-card .game-time { color:var(--purple); font-weight:bold; }
+.upcoming-card a { color:var(--purple); font-size:11px; font-weight:bold; margin-left:auto; align-self:flex-end; white-space:nowrap; }
+.sport-hero { min-height:340px; display:flex; align-items:flex-end; padding:45px 7%; color:white; background:linear-gradient(90deg,rgba(22,14,36,.94),rgba(33,20,56,.56)),url("sports banner.png") center/cover; border-bottom:5px solid var(--gold); }
+.sport-hero-content h2 { font-size:clamp(42px,7vw,72px); line-height:1.05; }
+.sport-hero-content p:last-child { margin-top:8px; color:#f0e9f7; }
+.team-gallery { padding:48px 6%; }
+.team-gallery h2 { margin-bottom:18px; }
+.gallery-note { color:var(--muted); margin-bottom:20px; font-size:14px; }
+.gallery-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+.gallery-placeholder { min-height:190px; padding:18px; background:linear-gradient(145deg,#eee9f5,#d8d0e6); border:1px dashed var(--purple); display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; color:var(--dark-purple); }
+.gallery-placeholder strong { font-size:17px; }
+.gallery-placeholder span { font-size:12px; margin-top:6px; }
+.schedule-section { padding:55px 6%; max-width:1500px; margin:0 auto; }
+.schedule-heading { display:flex; align-items:center; justify-content:space-between; gap:20px; margin-bottom:24px; padding-bottom:18px; border-bottom:3px solid var(--gold); }
+.schedule-heading p:last-child { color:var(--muted); margin-top:7px; }
+.record { display:flex; flex-direction:column; align-items:center; background:var(--dark-purple); color:white; padding:12px 20px; min-width:105px; border-radius:4px; }
+.record strong { font-size:27px; color:var(--gold); line-height:1.2; }
+.record span { font-size:11px; margin-top:4px; }
+.table-wrap { width:100%; overflow-x:auto; background:white; border-radius:5px; box-shadow:0 4px 15px rgba(33,20,56,.08); }
+table { width:100%; min-width:620px; border-collapse:collapse; text-align:left; }
+thead { background:var(--dark-purple); color:white; }
+th { padding:14px 16px; font-size:12px; text-transform:uppercase; letter-spacing:.4px; white-space:nowrap; }
+td { padding:12px 16px; border-bottom:1px solid var(--border); font-size:14px; }
+tbody tr:nth-child(even) { background:#f8f7fa; }
+tbody tr:hover { background:#eee8f8; }
+tbody tr:last-child td { border-bottom:none; }
+.league-game td:first-child { border-left:4px solid var(--gold); }
+.win { color:#237344; font-weight:bold; }
+.loss { color:#b52c37; font-weight:bold; }
+.pending { color:var(--purple); font-weight:bold; font-size:12px; }
+.table-note { color:var(--muted); margin-top:12px; font-size:12px; }
+.about-section { padding:70px 8%; text-align:center; color:white; background:var(--dark-purple); }
+.about-section h2 { color:white; margin-bottom:15px; }
+.about-section > p:last-child { max-width:720px; margin:auto; color:#e0dbe8; }
+.site-footer { text-align:center; padding:30px 20px; color:white; background:var(--deep-purple); border-top:4px solid var(--gold); }
+.footer-logo { width:58px; height:58px; object-fit:contain; margin-bottom:8px; }
+.site-footer p:first-of-type { font-size:13px; font-weight:bold; letter-spacing:1px; }
+.footer-small { color:#c8c0d4; font-size:12px; margin:7px 0 12px; }
+.site-footer a { color:var(--gold); font-size:12px; font-weight:bold; }
+@media(max-width:1000px) { .site-header { flex-direction:column; align-items:flex-start; } .main-nav { justify-content:flex-start; } .sports-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .upcoming-grid { grid-template-columns:1fr; } }
+@media(max-width:600px) { .site-header { padding:14px 5%; } .school-logo { width:54px; height:54px; } .brand h1 { font-size:20px; } .brand p { font-size:9px; letter-spacing:1px; } .main-nav a { padding:7px 8px; font-size:12px; } .hero { min-height:360px; padding:40px 6%; } .hero h2 { font-size:46px; } .section,.upcoming-section,.schedule-section,.team-gallery { padding:42px 5%; } .sports-grid,.gallery-grid { grid-template-columns:1fr; } .sport-card { min-height:180px; } .sport-hero { min-height:260px; padding:25px; } .schedule-heading { align-items:flex-start; } .record { padding:10px; min-width:85px; } .record strong { font-size:23px; } .upcoming-card { flex-wrap:wrap; } .upcoming-card a { margin-left:0; } }
+
+/* Football Photo Gallery */
+.football-photos {
+    padding: 30px;
+    text-align: center;
+}
+
+.football-photos h2 {
+    color: #4c2e82;
+    margin-bottom: 20px;
+}
+
 .photo-gallery {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -172,5 +275,7 @@ tbody tr:last-child td { border-bottom:none; }
     }
 }
         grid-template-columns: 1fr;
+    }
+}
     }
 }
