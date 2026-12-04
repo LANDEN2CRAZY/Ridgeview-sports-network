@@ -119,6 +119,58 @@ tbody tr:last-child td { border-bottom:none; }
 /* Make the gallery work on smaller screens */
 @media (max-width: 700px) {
     .photo-gallery {
+/* Basketball photo gallery */
+.team-gallery {
+    padding: 40px 5%;
+}
+
+.team-gallery h2 {
+    margin-bottom: 24px;
+    color: #241637;
+    font-size: 32px;
+}
+
+.team-gallery .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.team-gallery .gallery-grid img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+    box-shadow: 0 5px 16px rgba(25, 15, 40, 0.16);
+    transition: transform 0.25s ease;
+}
+
+.team-gallery .gallery-grid img:hover {
+    transform: translateY(-4px);
+}
+
+@media (max-width: 750px) {
+    .team-gallery .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .team-gallery .gallery-grid img {
+        height: 230px;
+    }
+}
+
+@media (max-width: 480px) {
+    .team-gallery .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team-gallery .gallery-grid img {
+        height: 280px;
+    }
+}
         grid-template-columns: 1fr;
     }
 }
