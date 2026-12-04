@@ -220,61 +220,32 @@ tbody tr:last-child td { border-bottom:none; }
     align-items: stretch;
 }
 
-/* Make each photo fill its card */
+/* Photo sizing and appearance */
 .photo-gallery img,
 .team-gallery .gallery-grid img {
     display: block;
     width: 100%;
     height: 290px;
-    object-fit: cover;
+    object-fit: contain;
     object-position: center;
-    background: #e9e5ef;
+    background-color: #211438;
     border-radius: 8px;
     border-bottom: 4px solid #b6a47a;
     box-shadow: 0 5px 15px rgba(33, 20, 56, 0.12);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-/* Subtle hover effect */
-.photo-gallery img:hover,
-.team-gallery .gallery-grid img:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 9px 20px rgba(33, 20, 56, 0.2);
+/* Keep the full player photos visible */
+.photo-gallery img:nth-child(1),
+.photo-gallery img:nth-child(2),
+.team-gallery .gallery-grid img:nth-child(1),
+.team-gallery .gallery-grid img:nth-child(2) {
+    object-fit: contain;
 }
 
-/* Tablets */
-@media (max-width: 850px) {
-    .photo-gallery,
-    .team-gallery .gallery-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 16px;
-    }
-
-    .photo-gallery img,
-    .team-gallery .gallery-grid img {
-        height: 260px;
-    }
-}
-
-/* Phones */
-@media (max-width: 550px) {
-    .football-photos,
-    .team-gallery {
-        padding: 32px 5%;
-    }
-
-    .football-photos h2,
-    .team-gallery h2 {
-        font-size: 26px;
-    }
-
-    .photo-gallery,
-    .team-gallery .gallery-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .photo-gallery img,
-    .team-gallery .gallery-grid img {
-        height: 300px;
-    }
+/* Let the wider third photos fill their cards */
+.photo-gallery img:nth-child(3),
+.team-gallery .gallery-grid img:nth-child(3) {
+    object-fit: cover;
+    object-position: center;
 }
