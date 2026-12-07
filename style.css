@@ -291,3 +291,12 @@ tbody tr:last-child td { border-bottom:none; }
     object-position: center;
     background: transparent;
 }
+
+/* Show the complete two-picture basketball collage */
+.team-gallery .gallery-grid img.basketball-collage {
+    width: 100% !important;
+    height: 500px !important;
+    object-fit: contain !important;
+    object-position: center !important;
+    background-color: #f4f2f7 !important;
+}
