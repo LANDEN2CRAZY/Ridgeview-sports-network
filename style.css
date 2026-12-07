@@ -290,3 +290,11 @@ tbody tr:last-child td { border-bottom:none; }
     object-position: center !important;
     background: #f4f2f7 !important;
 }
+/* Show the entire third basketball photo */
+.team-gallery .gallery-grid img:nth-child(3) {
+    width: 100% !important;
+    height: 290px !important;
+    object-fit: contain !important;
+    object-position: center !important;
+    background-color: #f4f2f7 !important;
+}
