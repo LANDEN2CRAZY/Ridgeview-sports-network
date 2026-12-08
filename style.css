@@ -195,7 +195,26 @@ tbody tr:last-child td { border-bottom:none; }
 @media(max-width:1000px) { .site-header { flex-direction:column; align-items:flex-start; } .main-nav { justify-content:flex-start; } .sports-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .upcoming-grid { grid-template-columns:1fr; } }
 @media(max-width:600px) { .site-header { padding:14px 5%; } .school-logo { width:54px; height:54px; } .brand h1 { font-size:20px; } .brand p { font-size:9px; letter-spacing:1px; } .main-nav a { padding:7px 8px; font-size:12px; } .hero { min-height:360px; padding:40px 6%; } .hero h2 { font-size:46px; } .section,.upcoming-section,.schedule-section,.team-gallery { padding:42px 5%; } .sports-grid,.gallery-grid { grid-template-columns:1fr; } .sport-card { min-height:180px; } .sport-hero { min-height:260px; padding:25px; } .schedule-heading { align-items:flex-start; } .record { padding:10px; min-width:85px; } .record strong { font-size:23px; } .upcoming-card { flex-wrap:wrap; } .upcoming-card a { margin-left:0; } }
 
-/* Same-size photo cards, with every part of each photo visible */
+/* Photo galleries */
+.photo-gallery,
+.team-gallery .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+}
+
+/* Purple background behind each photo */
+.photo-gallery > *,
+.team-gallery .gallery-grid > * {
+    background-color: #160e24 !important;
+    border-radius: 8px;
+    border-bottom: 4px solid #b6a47a;
+    box-shadow: 0 5px 15px rgba(33, 20, 56, 0.12);
+    overflow: hidden;
+}
+
+/* Keep every part of each photo visible */
 .photo-gallery img,
 .team-gallery .gallery-grid img {
     display: block;
@@ -203,19 +222,10 @@ tbody tr:last-child td { border-bottom:none; }
     height: 290px;
     object-fit: contain;
     object-position: center;
-    background-color: #160e24;
-    border-radius: 8px;
-    border-bottom: 4px solid #b6a47a;
-    box-shadow: 0 5px 15px rgba(33, 20, 56, 0.12);
-}
-
-/* Keep all photos aligned in matching grids */
-.photo-gallery,
-.team-gallery .gallery-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 22px;
-    align-items: center;
+    background-color: #160e24 !important;
+    border-radius: 0;
+    border-bottom: none;
+    box-shadow: none;
 }
 
 @media (max-width: 700px) {
@@ -224,4 +234,3 @@ tbody tr:last-child td { border-bottom:none; }
         grid-template-columns: 1fr;
     }
 }
-
