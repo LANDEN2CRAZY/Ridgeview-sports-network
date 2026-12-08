@@ -181,7 +181,7 @@ tbody tr:last-child td { border-bottom:none; }
 .league-game td:first-child { border-left:4px solid var(--gold); }
 .win { color:#237344; font-weight:bold; }
 .loss { color:#b52c37; font-weight:bold; }
-.tie { color #000000; font-weight:bold;} 
+.tie { color: #000000; font-weight:bold;} 
 .pending { color:var(--purple); font-weight:bold; font-size:12px; }
 .table-note { color:var(--muted); margin-top:12px; font-size:12px; }
 .about-section { padding:70px 8%; text-align:center; color:white; background:var(--dark-purple); }
